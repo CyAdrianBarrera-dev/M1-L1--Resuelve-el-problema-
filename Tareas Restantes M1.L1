@@ -1,0 +1,31 @@
+#First task
+nombre = input("¿Cuál es tu nombre? ")
+edad = int(input("¿Cuántos años tienes? ")) 
+# Convertir la entrada del usuario a un número entero
+edad_el_proximo_ano = edad + 1
+print("Hola,", nombre, "¡en un año tendrás", edad_el_proximo_ano, "años!")
+print('-----')
+
+#Second task
+word = input('Type a word:')
+vowels = 'aeiouáéíóú'
+count = 0
+for digit in word:
+    if digit in vowels:
+        count = count + 1
+print('The vowels number in the word is:', count)
+print('-----')
+#Third task
+x = 5
+x = x + 2
+x *= 3
+print(x) #Anser 21
+print('-----')
+
+#Fourth Task
+word = input('Enter a word:')
+if len(word) > 10:
+    word = word[:10]
+    print(word + '...')
+else:
+    print(word)
